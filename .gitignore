@@ -1,0 +1,63 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+
+# Backend - Maven
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+backend/HELP.md
+
+# Backend - Logs
+backend/logs/
+*.log
+
+# Frontend - Node
+frontend/node_modules/
+frontend/dist/
+frontend/.nuxt/
+frontend/.output/
+frontend/.vite/
+frontend/.cache/
+
+# Frontend - Build
+frontend/dist-ssr/
+frontend/*.local
+
+# Docker
+*.log
+
+# Database
+*.db
+*.sqlite
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+secrets/
+*.pem
+*.key
+*.crt
+
+# Test coverage
+coverage/
+*.cover
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
